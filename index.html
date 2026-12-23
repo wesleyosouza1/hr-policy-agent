@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HR policy agent</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; color: #222; }
+  h1 { font-size: 26px; margin: 0; }
+  a { color: #1f6f5c; }
+  select, input, button { font: inherit; padding: 10px; border: 1px solid #999; border-radius: 6px; background: #fff; color: #222; }
+  button { cursor: pointer; }
+  button:disabled { opacity: .5; }
+  #chat { border: 1px solid #ccc; border-radius: 6px; padding: 16px; margin: 16px 0; min-height: 220px; }
+  .question { font-weight: 600; margin: 16px 0 4px; }
+  .answer { margin: 0; }
+  .details { color: #666; font-size: 14px; margin: 4px 0 0; }
+  form { display: flex; gap: 8px; }
+  input { flex: 1; min-width: 0; }
+  form button { background: #1f6f5c; border-color: #1f6f5c; color: #fff; }
+  #examples button { font-size: 14px; margin: 8px 4px 0 0; text-align: left; }
+</style>
+</head>
+<body>
+<h1>HR policy agent</h1>
+<p>Answers questions about the policies of Solmar, a fictional company. Employees, former
+employees and candidates get answers from different documents. The code is on
+<a href="https://github.com/wesleyosouza1/hr-policy-agent">GitHub</a>.</p>
+
+<label>Signed in as <select id="user"></select></label>
+
+<div id="chat" aria-live="polite"><p id="status">Loading Python...</p></div>
+
+<form id="form">
+  <input id="question" placeholder="Ask a question" aria-label="Question" autocomplete="off">
+  <button disabled>Ask</button>
+</form>
+<div id="examples">
+  <button disabled>Can I work from home on Fridays?</button>
+  <button disabled>How many vacation days do I have left?</button>
+  <button disabled>How many vacation days does Maya have left?</button>
+  <button disabled>When do I get my final payment?</button>
+  <button disabled>My boss is bullying me</button>
+  <button disabled>What's the wifi password?</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/pyodide@314.0.8/pyodide.js"></script>
+<script>
+// Runs the same Python files as the repository, inside the browser (Pyodide).
+const POLICIES = [
+  "employee/benefits", "employee/conduct", "employee/expenses", "employee/joining_and_leaving",
+  "employee/parental_leave", "employee/performance", "employee/remote_work",
+  "employee/sick_leave", "employee/vacation", "former_employee/after_leaving", "candidate/hiring",
+];
+const FILES = ["hr_agent/agent.py", "hr_agent/search.py", "hr_agent/vacation.py",
+               "data/people.json", "data/other_words.json",
+               ...POLICIES.map(name => `data/policies/${name}.txt`)];
+
+const chat = document.getElementById("chat");
+const user = document.getElementById("user");
+const input = document.getElementById("question");
+let ask;
+
+function addLine(text, className) {
+  const p = document.createElement("p");
+  p.textContent = text;
+  p.className = className;
+  chat.append(p);
+  return p;
+}
+
+function send(question) {
+  if (!ask || !question.trim()) return;
+  const result = JSON.parse(ask(question, user.value));
+  const line = addLine(question, "question");
+  addLine(result.text, "answer");
+  if (result.source) addLine("Source: " + result.source, "details");
+  const close = result.top.filter(s => s.score > 0);
+  if (close.length) {
+    const top = close.map(s => `${s.title} (${s.score})`).join(", ");
+    addLine("Closest sections: " + top, "details");
+  }
+  line.scrollIntoView({ block: "nearest" });
+  input.value = "";
+}
+
+async function start() {
+  const python = await loadPyodide();
+  python.FS.mkdirTree("/app/hr_agent");
+  for (const profile of ["employee", "former_employee", "candidate"]) {
+    python.FS.mkdirTree("/app/data/policies/" + profile);
+  }
+  for (const file of FILES) {
+    const response = await fetch(file);
+    if (!response.ok) throw new Error("could not load " + file);
+    python.FS.writeFile("/app/" + file, await response.text());
+  }
+  ask = python.runPython(`
+import json, sys
+from datetime import date
+sys.path.insert(0, "/app")
+from hr_agent.agent import Agent
+
+agent = Agent()
+lambda question, user: json.dumps(agent.ask(question, user, date(2026, 9, 1)))
+`);
+  const people = JSON.parse(python.FS.readFile("/app/data/people.json", { encoding: "utf8" }));
+  for (const person of people) user.add(new Option(`${person.name} (${person.role})`, person.id));
+  user.value = "E02";
+  document.getElementById("status").textContent = "Ready. Ask something or try an example.";
+  document.querySelectorAll("button").forEach(b => b.disabled = false);
+}
+
+user.onchange = () => addLine("Now signed in as " + user.selectedOptions[0].text, "details");
+document.getElementById("form").onsubmit = e => { e.preventDefault(); send(input.value); };
+document.querySelectorAll("#examples button").forEach(b => b.onclick = () => send(b.textContent));
+start().catch(e => document.getElementById("status").textContent = "Could not start: " + e.message);
+</script>
+</body>
+</html>

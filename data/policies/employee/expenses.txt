@@ -1,0 +1,11 @@
+# Travel and expenses
+## Meals while traveling
+The company reimburses meals up to $60 per day on business trips. Alcohol is not reimbursed.
+## Hotels
+Book hotels through the travel portal. The limit is $180 per night, or $250 in capital cities.
+## Flights and trains
+Fly economy on trips under 6 hours. Take the train when the journey is shorter than 4 hours.
+## Using your own car
+Mileage in your own car is reimbursed at $0.45 per kilometer. Tolls and parking are paid separately.
+## Submitting receipts
+Submit receipts in the expense app within 30 days. Approved claims are paid with the next payroll.

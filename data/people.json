@@ -1,0 +1,9 @@
+[
+  {"id": "E01", "name": "Maya Torres", "role": "Operations manager", "manager_id": null, "start_date": "2019-04-01", "carried_over": 5, "vacation_taken": 11, "sick_days_taken": 2, "profile": "employee"},
+  {"id": "E02", "name": "Liam Novak", "role": "Logistics analyst", "manager_id": "E01", "start_date": "2022-09-12", "carried_over": 0, "vacation_taken": 18, "sick_days_taken": 4, "profile": "employee"},
+  {"id": "E03", "name": "Aisha Bello", "role": "Quality specialist", "manager_id": "E01", "start_date": "2026-07-01", "carried_over": 0, "vacation_taken": 3, "sick_days_taken": 0, "profile": "employee"},
+  {"id": "E04", "name": "Tom Fischer", "role": "Accountant", "manager_id": "E05", "start_date": "2020-01-15", "carried_over": 3, "vacation_taken": 25, "sick_days_taken": 9, "profile": "employee"},
+  {"id": "E05", "name": "Sofia Lindqvist", "role": "Finance manager", "manager_id": null, "start_date": "2018-02-05", "carried_over": 2, "vacation_taken": 14, "sick_days_taken": 1, "profile": "employee"},
+  {"id": "X01", "name": "Paula Mendes", "role": "Former employee", "profile": "former_employee"},
+  {"id": "C01", "name": "Kenji Mori", "role": "Candidate", "profile": "candidate"}
+]
