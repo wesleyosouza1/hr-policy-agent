@@ -161,3 +161,63 @@ final,unknown,,Is there free coffee?
 final,unknown,,What is the capital of Peru?
 final,unknown,,When is the company party?
 final,unknown,,Do you like your job?
+fresh,answer,vacation#annual-allowance,"Is 25 days the full holiday entitlement, or does it grow with seniority?"
+fresh,answer,vacation#requesting-time-off,"I want next Friday off, what's the process?"
+fresh,answer,vacation#carryover,"It's November and I still have eight days, what happens to them?"
+fresh,answer,vacation#public-holidays,"If a national holiday falls in the middle of my trip, does it cost me a day?"
+fresh,answer,remote_work#hybrid-schedule,Is it fine if I'm never in on Tuesdays?
+fresh,answer,remote_work#working-from-another-country,How early must I ask before working from abroad?
+fresh,answer,remote_work#home-office-equipment,"My chair at home is terrible, is there a budget for a new one?"
+fresh,answer,remote_work#core-hours,Can I finish at 2 pm every day?
+fresh,answer,sick_leave#reporting-an-absence,What time should I call in if I can't make it because of a cold?
+fresh,answer,sick_leave#medical-certificate,"I was out for four days, where do I send the paper from my doctor?"
+fresh,answer,sick_leave#sick-pay,What happens to my pay after 15 days of illness?
+fresh,answer,sick_leave#caring-for-a-sick-relative,"My husband is having surgery, can I be home with him?"
+fresh,answer,parental_leave#leave-for-the-birthing-parent,Is maternity leave fully paid?
+fresh,answer,parental_leave#leave-for-the-other-parent,Can I split my paternity weeks over the year?
+fresh,answer,parental_leave#adoption,"My partner and I are adopting, does each of us get time?"
+fresh,answer,parental_leave#notice-and-gradual-return,Will my pay drop if I do fewer hours in the first month after the baby?
+fresh,answer,expenses#meals-while-traveling,"Dinner in Berlin was 70 dollars, will I get all of it back?"
+fresh,answer,expenses#hotels,"My room in Madrid costs $230, is that allowed?"
+fresh,answer,expenses#flights-and-trains,"I have an eight-hour flight, does it have to be economy?"
+fresh,answer,expenses#using-your-own-car,"I drove 100 km to a client, how much will I get?"
+fresh,answer,expenses#submitting-receipts,Which app do I use to claim what I spent?
+fresh,answer,benefits#health-insurance,"I got married last week, how long do I have to include my spouse?"
+fresh,answer,benefits#retirement-plan,Can I raise my pension payments in March?
+fresh,answer,benefits#learning-budget,"I found a course for $900, who has to say yes?"
+fresh,answer,benefits#wellness-allowance,Is yoga covered?
+fresh,answer,performance#performance-reviews,Who will I talk to in my mid-year evaluation?
+fresh,answer,performance#salary-reviews,"If I do well this year, when will I see more money?"
+fresh,answer,performance#payday,"The 25th is a Sunday this month, when is the money in my account?"
+fresh,answer,performance#probation-period,"I started two weeks ago and I want to leave, how much notice do I owe?"
+fresh,answer,performance#overtime,Can I just stay late and claim the hours afterwards?
+fresh,answer,conduct#reporting-a-concern,"I saw someone falsify a report and I'm scared to say it, what are my options?"
+fresh,answer,conduct#gifts-from-suppliers,Can I accept a $30 box of chocolates from a vendor?
+fresh,answer,conduct#outside-work,"I'd like to teach evening classes, should I tell anyone?"
+fresh,answer,conduct#social-media,Can I mention a client project on Instagram?
+fresh,answer,joining_and_leaving#referral-bonus,"My cousin got the job I sent her, when do I receive the money?"
+fresh,answer,joining_and_leaving#notice-period,"I've been here three years, how long must I stay after resigning?"
+fresh,answer,joining_and_leaving#returning-equipment,"I work from home and I'm leaving, how do I send back the monitor?"
+fresh,answer,joining_and_leaving#final-payment,"I quit on Friday, when is everything settled?"
+fresh,unknown,,Does the company pay for my commute?
+fresh,unknown,,How many vacation days do interns get?
+fresh,unknown,,Can I take a six-month sabbatical?
+fresh,unknown,,Is there a company car for managers?
+fresh,unknown,,How much is the annual bonus?
+fresh,unknown,,Can I buy extra vacation days?
+fresh,unknown,,Does the health plan cover dental treatment?
+fresh,unknown,,Do I get a day off for moving house?
+fresh,unknown,,How many days do I get when a relative dies?
+fresh,unknown,,Can I get an advance on my salary?
+fresh,unknown,,Is there a daycare at the office?
+fresh,unknown,,Will the company pay for my visa?
+fresh,unknown,,How do I change my bank account for payroll?
+fresh,unknown,,Can I work four longer days instead of five?
+fresh,unknown,,Do you reimburse my home internet?
+fresh,unknown,,What is the policy for studying for a master's degree abroad?
+fresh,unknown,,Can I expense a taxi to the airport?
+fresh,unknown,,Is there a discount on company products?
+fresh,unknown,,How do I get promoted to senior?
+fresh,unknown,,Can I bring my child to work?
+fresh,unknown,,What are the visiting hours of the museum?
+fresh,unknown,,Which laptop brand is the best?

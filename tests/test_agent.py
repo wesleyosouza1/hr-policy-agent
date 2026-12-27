@@ -15,7 +15,7 @@ LIAM = "E02"
 CANDIDATE = "C01"
 
 agent = Agent()
-cases = json.loads((DATA / "cases.json").read_text())
+cases = json.loads((DATA / "cases.json").read_text("utf-8"))
 
 
 def test_answer_comes_with_source():

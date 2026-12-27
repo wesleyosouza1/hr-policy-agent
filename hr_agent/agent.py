@@ -33,10 +33,12 @@ UNKNOWN_TEXT = (
 
 
 class Agent:
-    def __init__(self):
+    def __init__(self, writer=None):
+        """Without a writer, the answer is the text of the best section."""
+        self.writer = writer
         # One index per profile, so nobody can get an answer written for another one.
         self.search = {profile: Search(profile) for profile in PROFILES}
-        self.people = json.loads((DATA / "people.json").read_text())
+        self.people = json.loads((DATA / "people.json").read_text("utf-8"))
 
     def ask(self, question, user_id, today):
         text = question.lower().replace("’", "'")
@@ -59,6 +61,8 @@ class Agent:
         if (person or re.search(EVERYONE, text)) and re.search(PRIVATE, text):
             return reply("deny", "I can't share other people's personal data.")
 
+        if self.writer:
+            return self.written_answer(question, profile)
         return self.policy(question, profile)
 
     def find_person(self, text):
@@ -79,6 +83,16 @@ class Agent:
             return reply("unknown", UNKNOWN_TEXT, results=results)
         section = results[0][1]
         return reply("answer", section["text"], section["id"], results)
+
+    def written_answer(self, question, profile):
+        """The language model only sees sections written for this profile."""
+        results = [r for r in self.search[profile].find(question, top=5) if r[0] > 0]
+        if not results:
+            return reply("unknown", UNKNOWN_TEXT)
+        section, text = self.writer.write(question, [s for _, s in results])
+        if section is None:
+            return reply("unknown", UNKNOWN_TEXT, results=results)
+        return reply("answer", text, section["id"], results)
 
 
 def reply(kind, text, source=None, results=()):

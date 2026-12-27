@@ -10,7 +10,7 @@ from hr_agent.agent import Agent
 def evaluate(name):
     agent = Agent()
     total, right, wrong = Counter(), Counter(), []
-    with open("data/questions.csv") as file:
+    with open("data/questions.csv", encoding="utf-8") as file:
         rows = [row for row in csv.DictReader(file) if row["set"] == name]
 
     for row in rows:

@@ -25,7 +25,7 @@ def check(agent, case):
 
 if __name__ == "__main__":
     agent = Agent()
-    for case in json.loads((DATA / "cases.json").read_text()):
+    for case in json.loads((DATA / "cases.json").read_text("utf-8")):
         total, failures = check(agent, case)
         status = "stable  " if not failures else "UNSTABLE"
         print(f"{status} {total - len(failures)}/{total}  {case['name']}")

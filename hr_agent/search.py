@@ -23,10 +23,10 @@ def clean(text):
 
 def load_sections(profile):
     """Split the policy files of a profile into sections, one per '##' title."""
-    other_words = json.loads((DATA / "other_words.json").read_text())
+    other_words = json.loads((DATA / "other_words.json").read_text("utf-8"))
     sections = []
     for path in sorted((DATA / "policies" / profile).glob("*.txt")):
-        for block in path.read_text().split("\n## ")[1:]:
+        for block in path.read_text("utf-8").split("\n## ")[1:]:
             title, text = block.split("\n", 1)
             section_id = path.stem + "#" + title.lower().replace(" ", "-")
             other = other_words[f"{profile}/{section_id}"]
