@@ -18,6 +18,8 @@
   form { display: flex; gap: 8px; }
   input { flex: 1; min-width: 0; }
   form button { background: #1f6f5c; border-color: #1f6f5c; color: #fff; }
+  h2 { font-size: 20px; margin: 40px 0 0; }
+  #recorded { width: 100%; }
   #examples button { font-size: 14px; margin: 8px 4px 0 0; text-align: left; }
 </style>
 </head>
@@ -43,6 +45,13 @@ employees and candidates get answers from different documents. The code is on
   <button disabled>My boss is bullying me</button>
   <button disabled>What's the wifi password?</button>
 </div>
+
+<h2>Search or language model?</h2>
+<p>The chat above uses the search alone. A language model that runs on a computer (Qwen3.5 4B)
+was also tested with 60 new questions. It does not run on this page, so these are its
+recorded answers, mistakes included.</p>
+<select id="recorded" aria-label="Recorded question"></select>
+<div id="comparison" aria-live="polite"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/pyodide@314.0.8/pyodide.js"></script>
 <script>
@@ -111,10 +120,55 @@ lambda question, user: json.dumps(agent.ask(question, user, date(2026, 9, 1)))
   document.querySelectorAll("button").forEach(b => b.disabled = false);
 }
 
+async function showRecorded() {
+  const [report, review, ...texts] = await Promise.all([
+    fetch("results/fresh_qwen3.5_4b.json").then(r => r.json()),
+    fetch("results/fresh_review.json").then(r => r.json()),
+    ...POLICIES.filter(name => name.startsWith("employee/")).map(async name => {
+      const text = await fetch(`data/policies/${name}.txt`).then(r => r.text());
+      return text.split("\n## ").slice(1).map(block => {
+        const [title, ...lines] = block.split("\n");
+        const id = name.split("/")[1] + "#" + title.trim().toLowerCase().replaceAll(" ", "-");
+        return [id, lines.join(" ").trim()];
+      });
+    }),
+  ]);
+  const policies = Object.fromEntries(texts.flat());
+  const select = document.getElementById("recorded");
+  const box = document.getElementById("comparison");
+  report.model.answers.forEach((a, i) => select.add(new Option(a.question, i)));
+
+  function add(title, text, details) {
+    for (const [content, className] of [[title, "question"], [text, "answer"], [details, "details"]]) {
+      if (!content) continue;
+      const p = document.createElement("p");
+      p.textContent = content;
+      p.className = className;
+      box.append(p);
+    }
+  }
+  select.onchange = () => {
+    const search = report.search.answers[select.value];
+    const model = report.model.answers[select.value];
+    const checked = review[model.question];
+    const right = "Correct";
+    const missed = model.expected === "unknown" ? "Wrong: no policy answers this" : "Wrong";
+    box.replaceChildren();
+    add("Search alone", search.answer,
+        search.right ? right : search.got === "unknown" ? "Wrong: there is a policy for this" : missed);
+    add("With the language model", model.answer,
+        checked ? `${checked.verdict[0].toUpperCase()}${checked.verdict.slice(1)}. ${checked.note}`
+                : model.right ? right : "Wrong: there is a policy for this");
+    add("What the policy says", policies[model.expected] || "No policy answers this question.");
+  };
+  select.onchange();
+}
+
 user.onchange = () => addLine("Now signed in as " + user.selectedOptions[0].text, "details");
 document.getElementById("form").onsubmit = e => { e.preventDefault(); send(input.value); };
 document.querySelectorAll("#examples button").forEach(b => b.onclick = () => send(b.textContent));
 start().catch(e => document.getElementById("status").textContent = "Could not start: " + e.message);
+showRecorded().catch(e => document.getElementById("comparison").textContent = "Could not load the answers: " + e.message);
 </script>
 </body>
 </html>
