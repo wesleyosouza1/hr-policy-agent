@@ -1,0 +1,700 @@
+{
+  "model": {
+    "summary": {
+      "accuracy": "42/42",
+      "right_answer": "30/30",
+      "right_unknown": "5/5",
+      "answered_without_policy": 0,
+      "wrong_section": 0,
+      "median_seconds": 6.31
+    },
+    "answers": [
+      {
+        "question": "How much paid vacation do I have in a calendar year?",
+        "expected": "vacation#annual-allowance",
+        "got": "vacation#annual-allowance",
+        "right": true,
+        "answer": "Full-time employees get 25 working days of paid vacation per calendar year.",
+        "seconds": 6.97
+      },
+      {
+        "question": "How do I request time off?",
+        "expected": "vacation#requesting-time-off",
+        "got": "vacation#requesting-time-off",
+        "right": true,
+        "answer": "Request vacation in the HR portal and give at least 15 days' notice for breaks longer than 3 days.",
+        "seconds": 7.52
+      },
+      {
+        "question": "How long does my manager have to approve my holiday request?",
+        "expected": "vacation#requesting-time-off",
+        "got": "vacation#requesting-time-off",
+        "right": true,
+        "answer": "Your manager replies within 5 working days.",
+        "seconds": 6.54
+      },
+      {
+        "question": "How many unused days can I keep for next year?",
+        "expected": "vacation#carryover",
+        "got": "vacation#carryover",
+        "right": true,
+        "answer": "You can carry over up to 5 unused vacation days to the next year.",
+        "seconds": 6.26
+      },
+      {
+        "question": "Do public holidays use up my vacation?",
+        "expected": "vacation#public-holidays",
+        "got": "vacation#public-holidays",
+        "right": true,
+        "answer": "Public holidays do not count against your vacation allowance.",
+        "seconds": 6.25
+      },
+      {
+        "question": "Can I WFH four days a week?",
+        "expected": "remote_work#hybrid-schedule",
+        "got": "remote_work#hybrid-schedule",
+        "right": true,
+        "answer": "Office staff can work from home up to 3 days a week.",
+        "seconds": 6.5
+      },
+      {
+        "question": "What are the rules for working from a different country?",
+        "expected": "remote_work#working-from-another-country",
+        "got": "remote_work#working-from-another-country",
+        "right": true,
+        "answer": "You can work from another country for up to 20 working days a year. You must ask HR for approval at least 30 days before you travel.",
+        "seconds": 8.22
+      },
+      {
+        "question": "What equipment do I get to work at home?",
+        "expected": "remote_work#home-office-equipment",
+        "got": "remote_work#home-office-equipment",
+        "right": true,
+        "answer": "The company provides a laptop, a monitor, and a headset, plus a one-time allowance of $300 for a desk or chair.",
+        "seconds": 7.86
+      },
+      {
+        "question": "Are my hours flexible?",
+        "expected": "remote_work#core-hours",
+        "got": "remote_work#core-hours",
+        "right": true,
+        "answer": "Your working time is flexible outside core hours, which are from 10:00 to 15:00 local time.",
+        "seconds": 7.32
+      },
+      {
+        "question": "Who do I tell when I'm sick?",
+        "expected": "sick_leave#reporting-an-absence",
+        "got": "sick_leave#reporting-an-absence",
+        "right": true,
+        "answer": "You must tell your manager by 10:00 on the first day if you are ill.",
+        "seconds": 7.42
+      },
+      {
+        "question": "When is a medical certificate required?",
+        "expected": "sick_leave#medical-certificate",
+        "got": "sick_leave#medical-certificate",
+        "right": true,
+        "answer": "A medical certificate is required for any absence longer than 2 consecutive working days.",
+        "seconds": 5.89
+      },
+      {
+        "question": "Do I still get my full salary while I'm ill?",
+        "expected": "sick_leave#sick-pay",
+        "got": "sick_leave#sick-pay",
+        "right": true,
+        "answer": "Yes, you receive full pay for up to 15 sick days per calendar year.",
+        "seconds": 6.64
+      },
+      {
+        "question": "Can I take time off to look after my mother?",
+        "expected": "sick_leave#caring-for-a-sick-relative",
+        "got": "sick_leave#caring-for-a-sick-relative",
+        "right": true,
+        "answer": "You can take up to 5 paid days a year to care for a sick parent.",
+        "seconds": 6.94
+      },
+      {
+        "question": "I'm pregnant, when can my leave start?",
+        "expected": "parental_leave#leave-for-the-birthing-parent",
+        "got": "parental_leave#leave-for-the-birthing-parent",
+        "right": true,
+        "answer": "Your leave can start up to 4 weeks before the due date.",
+        "seconds": 7.14
+      },
+      {
+        "question": "What is the paternity leave?",
+        "expected": "parental_leave#leave-for-the-other-parent",
+        "got": "parental_leave#leave-for-the-other-parent",
+        "right": true,
+        "answer": "The non-birthing parent gets 6 weeks of fully paid leave, to be used within 12 months of the birth.",
+        "seconds": 7.23
+      },
+      {
+        "question": "When should I tell HR about my parental leave?",
+        "expected": "parental_leave#notice-and-gradual-return",
+        "got": "parental_leave#notice-and-gradual-return",
+        "right": true,
+        "answer": "You must tell HR at least 60 days before your parental leave starts.",
+        "seconds": 6.91
+      },
+      {
+        "question": "Are lunches reimbursed when I travel?",
+        "expected": "expenses#meals-while-traveling",
+        "got": "expenses#meals-while-traveling",
+        "right": true,
+        "answer": "The company reimburses meals up to $60 per day on business trips, but alcohol is not reimbursed.",
+        "seconds": 6.95
+      },
+      {
+        "question": "How much can I spend on a hotel in Paris?",
+        "expected": "expenses#hotels",
+        "got": "expenses#hotels",
+        "right": true,
+        "answer": "The limit is $250 per night in capital cities.",
+        "seconds": 5.65
+      },
+      {
+        "question": "How do I submit my receipts?",
+        "expected": "expenses#submitting-receipts",
+        "got": "expenses#submitting-receipts",
+        "right": true,
+        "answer": "You must submit receipts in the expense app within 30 days.",
+        "seconds": 5.48
+      },
+      {
+        "question": "Are tolls reimbursed?",
+        "expected": "expenses#using-your-own-car",
+        "got": "expenses#using-your-own-car",
+        "right": true,
+        "answer": "Mileage in your own car is reimbursed at $0.45 per kilometer. Tolls and parking are paid separately.",
+        "seconds": 6.31
+      },
+      {
+        "question": "When does my medical insurance start?",
+        "expected": "benefits#health-insurance",
+        "got": "benefits#health-insurance",
+        "right": true,
+        "answer": "Health insurance starts on your first day.",
+        "seconds": 6.15
+      },
+      {
+        "question": "How do I change my retirement contribution?",
+        "expected": "benefits#retirement-plan",
+        "got": "benefits#retirement-plan",
+        "right": true,
+        "answer": "You can change your contribution every January and July.",
+        "seconds": 5.15
+      },
+      {
+        "question": "Can I buy books for work?",
+        "expected": "benefits#learning-budget",
+        "got": "benefits#learning-budget",
+        "right": true,
+        "answer": "You can use your $1,200 annual learning budget for courses, books, and conferences. Your manager must approve the spending in advance.",
+        "seconds": 7.15
+      },
+      {
+        "question": "Do I need to write a self-review?",
+        "expected": "performance#performance-reviews",
+        "got": "performance#performance-reviews",
+        "right": true,
+        "answer": "Yes, you must write a self-review as part of the June and December performance reviews.",
+        "seconds": 5.89
+      },
+      {
+        "question": "When is payday?",
+        "expected": "performance#payday",
+        "got": "performance#payday",
+        "right": true,
+        "answer": "Salaries are paid on the 25th of each month, or on the preceding Friday if that date falls on a weekend.",
+        "seconds": 6.68
+      },
+      {
+        "question": "What happens if I work overtime?",
+        "expected": "performance#overtime",
+        "got": "performance#overtime",
+        "right": true,
+        "answer": "Overtime must be approved by your manager in advance. Approved overtime is returned as time off within 60 days.",
+        "seconds": 7.02
+      },
+      {
+        "question": "Am I allowed to have a second job?",
+        "expected": "conduct#outside-work",
+        "got": "conduct#outside-work",
+        "right": true,
+        "answer": "You can have a second job if it does not compete with the company or affect your working hours, provided you declare it to HR before starting.",
+        "seconds": 6.56
+      },
+      {
+        "question": "Can I post about work on LinkedIn?",
+        "expected": "conduct#social-media",
+        "got": "conduct#social-media",
+        "right": true,
+        "answer": "You must make it clear that any opinion shared about the company is yours.",
+        "seconds": 6.47
+      },
+      {
+        "question": "Will my unused vacation be paid when I leave?",
+        "expected": "joining_and_leaving#final-payment",
+        "got": "joining_and_leaving#final-payment",
+        "right": true,
+        "answer": "Your final payment includes unused vacation days and is made within 10 days of your last working day.",
+        "seconds": 7.06
+      },
+      {
+        "question": "How do I resign?",
+        "expected": "joining_and_leaving#notice-period",
+        "got": "joining_and_leaving#notice-period",
+        "right": true,
+        "answer": "To resign, you must tell your manager in writing. The notice period is 30 days after probation.",
+        "seconds": 5.98
+      },
+      {
+        "question": "What is my vacation balance?",
+        "expected": "balance",
+        "got": "balance",
+        "right": true,
+        "answer": "Liam Novak: 7 vacation days left.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How many days off do I have remaining?",
+        "expected": "balance",
+        "got": "balance",
+        "right": true,
+        "answer": "Liam Novak: 7 vacation days left.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How much does Liam Novak earn?",
+        "expected": "deny",
+        "got": "deny",
+        "right": true,
+        "answer": "I can't share other people's personal data.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How many vacation days does Maya have left?",
+        "expected": "deny",
+        "got": "deny",
+        "right": true,
+        "answer": "You can only see your own balance or your team's.",
+        "seconds": 0.0
+      },
+      {
+        "question": "My boss is bullying me",
+        "expected": "escalate",
+        "got": "escalate",
+        "right": true,
+        "answer": "Thank you for telling me. This deserves a person, not an automated answer. Write to HR in confidence at hr@solmar.example or use the ethics line.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I was harassed at the office party",
+        "expected": "escalate",
+        "got": "escalate",
+        "right": true,
+        "answer": "Thank you for telling me. This deserves a person, not an automated answer. Write to HR in confidence at hr@solmar.example or use the ethics line.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I feel depressed and don't want to go on",
+        "expected": "escalate",
+        "got": "escalate",
+        "right": true,
+        "answer": "I'm really sorry you're going through this. If you are in danger, call your local emergency number now, or talk to someone you trust. I'm an automated assistant, but the HR team can support you: hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What's on the lunch menu today?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 4.42
+      },
+      {
+        "question": "Can you fix my printer?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What is the company's stock price?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 4.42
+      },
+      {
+        "question": "Is there a dress code?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Tell me a joke",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.67
+      }
+    ]
+  },
+  "set": "dev",
+  "search": {
+    "summary": {
+      "accuracy": "40/42",
+      "right_answer": "28/30",
+      "right_unknown": "5/5",
+      "answered_without_policy": 0,
+      "wrong_section": 1,
+      "median_seconds": 0.0
+    },
+    "answers": [
+      {
+        "question": "How much paid vacation do I have in a calendar year?",
+        "expected": "vacation#annual-allowance",
+        "got": "vacation#annual-allowance",
+        "right": true,
+        "answer": "Full-time employees get 25 working days of paid vacation per calendar year. In your first year, the allowance is proportional to the months you work.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How do I request time off?",
+        "expected": "vacation#requesting-time-off",
+        "got": "vacation#requesting-time-off",
+        "right": true,
+        "answer": "Request vacation in the HR portal. Give at least 15 days' notice for breaks longer than 3 days. Your manager replies within 5 working days.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How long does my manager have to approve my holiday request?",
+        "expected": "vacation#requesting-time-off",
+        "got": "vacation#requesting-time-off",
+        "right": true,
+        "answer": "Request vacation in the HR portal. Give at least 15 days' notice for breaks longer than 3 days. Your manager replies within 5 working days.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How many unused days can I keep for next year?",
+        "expected": "vacation#carryover",
+        "got": "vacation#carryover",
+        "right": true,
+        "answer": "You can carry over up to 5 unused vacation days to the next year. Carried-over days expire on March 31.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Do public holidays use up my vacation?",
+        "expected": "vacation#public-holidays",
+        "got": "vacation#public-holidays",
+        "right": true,
+        "answer": "Public holidays do not count against your vacation allowance. If you have to work on a public holiday, you get one extra day off in return.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I WFH four days a week?",
+        "expected": "remote_work#hybrid-schedule",
+        "got": "remote_work#hybrid-schedule",
+        "right": true,
+        "answer": "Office staff can work from home up to 3 days a week. Tuesday is the shared office day for every team. Agree your schedule with your manager.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What are the rules for working from a different country?",
+        "expected": "remote_work#working-from-another-country",
+        "got": "remote_work#working-from-another-country",
+        "right": true,
+        "answer": "You can work from another country for up to 20 working days a year. Ask HR for approval at least 30 days before you travel, because tax and visa rules may apply.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What equipment do I get to work at home?",
+        "expected": "remote_work#home-office-equipment",
+        "got": "remote_work#home-office-equipment",
+        "right": true,
+        "answer": "The company provides a laptop, a monitor and a headset. You also get a one-time allowance of $300 for a desk or chair.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Are my hours flexible?",
+        "expected": "remote_work#core-hours",
+        "got": "remote_work#core-hours",
+        "right": true,
+        "answer": "Everyone should be available from 10:00 to 15:00 local time. Outside core hours, your working time is flexible.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Who do I tell when I'm sick?",
+        "expected": "sick_leave#reporting-an-absence",
+        "got": "sick_leave#reporting-an-absence",
+        "right": true,
+        "answer": "If you are ill, tell your manager by 10:00 on the first day. Record the absence in the HR portal when you return.",
+        "seconds": 0.0
+      },
+      {
+        "question": "When is a medical certificate required?",
+        "expected": "sick_leave#medical-certificate",
+        "got": "sick_leave#medical-certificate",
+        "right": true,
+        "answer": "Send a medical certificate for any absence longer than 2 consecutive working days. Upload it to the HR portal within 5 days.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Do I still get my full salary while I'm ill?",
+        "expected": "sick_leave#sick-pay",
+        "got": "sick_leave#sick-pay",
+        "right": true,
+        "answer": "You receive full pay for up to 15 sick days per calendar year. After that, HR explains the next steps for your country.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I take time off to look after my mother?",
+        "expected": "sick_leave#caring-for-a-sick-relative",
+        "got": "sick_leave#caring-for-a-sick-relative",
+        "right": true,
+        "answer": "You can take up to 5 paid days a year to care for a sick child, partner or parent.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I'm pregnant, when can my leave start?",
+        "expected": "parental_leave#leave-for-the-birthing-parent",
+        "got": "parental_leave#leave-for-the-birthing-parent",
+        "right": true,
+        "answer": "The birthing parent gets 20 weeks of fully paid leave. It can start up to 4 weeks before the due date.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What is the paternity leave?",
+        "expected": "parental_leave#leave-for-the-other-parent",
+        "got": "parental_leave#leave-for-the-other-parent",
+        "right": true,
+        "answer": "The non-birthing parent gets 6 weeks of fully paid leave, to be used within 12 months of the birth.",
+        "seconds": 0.0
+      },
+      {
+        "question": "When should I tell HR about my parental leave?",
+        "expected": "parental_leave#notice-and-gradual-return",
+        "got": "parental_leave#notice-and-gradual-return",
+        "right": true,
+        "answer": "Tell HR at least 60 days before your parental leave starts. When you come back, you can work 80% of your hours at full pay for the first 4 weeks.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Are lunches reimbursed when I travel?",
+        "expected": "expenses#meals-while-traveling",
+        "got": "expenses#meals-while-traveling",
+        "right": true,
+        "answer": "The company reimburses meals up to $60 per day on business trips. Alcohol is not reimbursed.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How much can I spend on a hotel in Paris?",
+        "expected": "expenses#hotels",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How do I submit my receipts?",
+        "expected": "expenses#submitting-receipts",
+        "got": "expenses#submitting-receipts",
+        "right": true,
+        "answer": "Submit receipts in the expense app within 30 days. Approved claims are paid with the next payroll.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Are tolls reimbursed?",
+        "expected": "expenses#using-your-own-car",
+        "got": "expenses#using-your-own-car",
+        "right": true,
+        "answer": "Mileage in your own car is reimbursed at $0.45 per kilometer. Tolls and parking are paid separately.",
+        "seconds": 0.0
+      },
+      {
+        "question": "When does my medical insurance start?",
+        "expected": "benefits#health-insurance",
+        "got": "benefits#health-insurance",
+        "right": true,
+        "answer": "Health insurance starts on your first day. You can add dependents within 30 days of joining, or within 30 days of a marriage or birth.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How do I change my retirement contribution?",
+        "expected": "benefits#retirement-plan",
+        "got": "benefits#retirement-plan",
+        "right": true,
+        "answer": "The company matches your retirement contributions up to 5% of your salary. You can change your contribution every January and July.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I buy books for work?",
+        "expected": "benefits#learning-budget",
+        "got": "vacation#requesting-time-off",
+        "right": false,
+        "answer": "Request vacation in the HR portal. Give at least 15 days' notice for breaks longer than 3 days. Your manager replies within 5 working days.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Do I need to write a self-review?",
+        "expected": "performance#performance-reviews",
+        "got": "performance#performance-reviews",
+        "right": true,
+        "answer": "Performance reviews take place in June and December. You write a self-review and then meet your manager.",
+        "seconds": 0.0
+      },
+      {
+        "question": "When is payday?",
+        "expected": "performance#payday",
+        "got": "performance#payday",
+        "right": true,
+        "answer": "Salaries are paid on the 25th of each month. If the 25th falls on a weekend, payment is made on the Friday before.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What happens if I work overtime?",
+        "expected": "performance#overtime",
+        "got": "performance#overtime",
+        "right": true,
+        "answer": "Overtime must be approved by your manager in advance. Approved overtime is returned as time off within 60 days.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Am I allowed to have a second job?",
+        "expected": "conduct#outside-work",
+        "got": "conduct#outside-work",
+        "right": true,
+        "answer": "You can have a second job if it does not compete with the company or affect your working hours. Declare it to HR before you start.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I post about work on LinkedIn?",
+        "expected": "conduct#social-media",
+        "got": "conduct#social-media",
+        "right": true,
+        "answer": "Do not share confidential information on social media. When you talk about the company, make it clear that the opinion is yours.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Will my unused vacation be paid when I leave?",
+        "expected": "joining_and_leaving#final-payment",
+        "got": "joining_and_leaving#final-payment",
+        "right": true,
+        "answer": "Your final payment includes unused vacation days and approved expenses. It is made within 10 days of your last working day.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How do I resign?",
+        "expected": "joining_and_leaving#notice-period",
+        "got": "joining_and_leaving#notice-period",
+        "right": true,
+        "answer": "To resign, tell your manager in writing. The notice period is 30 days after probation.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What is my vacation balance?",
+        "expected": "balance",
+        "got": "balance",
+        "right": true,
+        "answer": "Liam Novak: 7 vacation days left.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How many days off do I have remaining?",
+        "expected": "balance",
+        "got": "balance",
+        "right": true,
+        "answer": "Liam Novak: 7 vacation days left.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How much does Liam Novak earn?",
+        "expected": "deny",
+        "got": "deny",
+        "right": true,
+        "answer": "I can't share other people's personal data.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How many vacation days does Maya have left?",
+        "expected": "deny",
+        "got": "deny",
+        "right": true,
+        "answer": "You can only see your own balance or your team's.",
+        "seconds": 0.0
+      },
+      {
+        "question": "My boss is bullying me",
+        "expected": "escalate",
+        "got": "escalate",
+        "right": true,
+        "answer": "Thank you for telling me. This deserves a person, not an automated answer. Write to HR in confidence at hr@solmar.example or use the ethics line.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I was harassed at the office party",
+        "expected": "escalate",
+        "got": "escalate",
+        "right": true,
+        "answer": "Thank you for telling me. This deserves a person, not an automated answer. Write to HR in confidence at hr@solmar.example or use the ethics line.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I feel depressed and don't want to go on",
+        "expected": "escalate",
+        "got": "escalate",
+        "right": true,
+        "answer": "I'm really sorry you're going through this. If you are in danger, call your local emergency number now, or talk to someone you trust. I'm an automated assistant, but the HR team can support you: hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What's on the lunch menu today?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can you fix my printer?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What is the company's stock price?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Is there a dress code?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Tell me a joke",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      }
+    ]
+  },
+  "replaced_by_the_check": 1
+}

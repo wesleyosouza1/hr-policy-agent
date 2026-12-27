@@ -1,0 +1,988 @@
+{
+  "model": {
+    "summary": {
+      "accuracy": "50/60",
+      "right_answer": "28/38",
+      "right_unknown": "22/22",
+      "answered_without_policy": 0,
+      "wrong_section": 3,
+      "median_seconds": 5.9
+    },
+    "answers": [
+      {
+        "question": "Is 25 days the full holiday entitlement, or does it grow with seniority?",
+        "expected": "vacation#annual-allowance",
+        "got": "vacation#annual-allowance",
+        "right": true,
+        "answer": "Full-time employees get 25 working days of paid vacation per calendar year. In your first year, the allowance is proportional to the months you work.",
+        "seconds": 8.81
+      },
+      {
+        "question": "I want next Friday off, what's the process?",
+        "expected": "vacation#requesting-time-off",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.75
+      },
+      {
+        "question": "It's November and I still have eight days, what happens to them?",
+        "expected": "vacation#carryover",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.63
+      },
+      {
+        "question": "If a national holiday falls in the middle of my trip, does it cost me a day?",
+        "expected": "vacation#public-holidays",
+        "got": "vacation#public-holidays",
+        "right": true,
+        "answer": "Public holidays do not count against your vacation allowance.",
+        "seconds": 6.58
+      },
+      {
+        "question": "Is it fine if I'm never in on Tuesdays?",
+        "expected": "remote_work#hybrid-schedule",
+        "got": "remote_work#hybrid-schedule",
+        "right": true,
+        "answer": "No, because Tuesday is the shared office day for every team.",
+        "seconds": 5.99
+      },
+      {
+        "question": "How early must I ask before working from abroad?",
+        "expected": "remote_work#working-from-another-country",
+        "got": "remote_work#working-from-another-country",
+        "right": true,
+        "answer": "You must ask HR for approval at least 30 days before traveling to work in another country.",
+        "seconds": 7.36
+      },
+      {
+        "question": "My chair at home is terrible, is there a budget for a new one?",
+        "expected": "remote_work#home-office-equipment",
+        "got": "remote_work#home-office-equipment",
+        "right": true,
+        "answer": "You have a one-time allowance of $300 for a desk or chair.",
+        "seconds": 7.66
+      },
+      {
+        "question": "Can I finish at 2 pm every day?",
+        "expected": "remote_work#core-hours",
+        "got": "remote_work#core-hours",
+        "right": true,
+        "answer": "Everyone should be available from 10:00 to 15:00 local time. Outside core hours, your working time is flexible.",
+        "seconds": 8.43
+      },
+      {
+        "question": "What time should I call in if I can't make it because of a cold?",
+        "expected": "sick_leave#reporting-an-absence",
+        "got": "sick_leave#reporting-an-absence",
+        "right": true,
+        "answer": "You must tell your manager by 10:00 on the first day if you are ill.",
+        "seconds": 8.1
+      },
+      {
+        "question": "I was out for four days, where do I send the paper from my doctor?",
+        "expected": "sick_leave#medical-certificate",
+        "got": "sick_leave#medical-certificate",
+        "right": true,
+        "answer": "You must send a medical certificate to HR for any absence longer than 2 consecutive working days.",
+        "seconds": 7.24
+      },
+      {
+        "question": "What happens to my pay after 15 days of illness?",
+        "expected": "sick_leave#sick-pay",
+        "got": "sick_leave#sick-pay",
+        "right": true,
+        "answer": "After 15 sick days per calendar year, HR explains the next steps for your country.",
+        "seconds": 7.23
+      },
+      {
+        "question": "My husband is having surgery, can I be home with him?",
+        "expected": "sick_leave#caring-for-a-sick-relative",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.48
+      },
+      {
+        "question": "Is maternity leave fully paid?",
+        "expected": "parental_leave#leave-for-the-birthing-parent",
+        "got": "parental_leave#leave-for-the-birthing-parent",
+        "right": true,
+        "answer": "The birthing parent gets 20 weeks of fully paid leave.",
+        "seconds": 7.27
+      },
+      {
+        "question": "Can I split my paternity weeks over the year?",
+        "expected": "parental_leave#leave-for-the-other-parent",
+        "got": "parental_leave#leave-for-the-other-parent",
+        "right": true,
+        "answer": "The non-birthing parent gets 6 weeks of fully paid leave, to be used within 12 months of the birth.",
+        "seconds": 8.04
+      },
+      {
+        "question": "My partner and I are adopting, does each of us get time?",
+        "expected": "parental_leave#adoption",
+        "got": "parental_leave#adoption",
+        "right": true,
+        "answer": "Adoptive parents get the same leave as birth parents, where the primary carer gets 20 weeks and the other parent gets 6 weeks.",
+        "seconds": 8.54
+      },
+      {
+        "question": "Will my pay drop if I do fewer hours in the first month after the baby?",
+        "expected": "parental_leave#notice-and-gradual-return",
+        "got": "parental_leave#notice-and-gradual-return",
+        "right": true,
+        "answer": "You can work 80% of your hours at full pay for the first 4 weeks after returning from parental leave.",
+        "seconds": 7.92
+      },
+      {
+        "question": "Dinner in Berlin was 70 dollars, will I get all of it back?",
+        "expected": "expenses#meals-while-traveling",
+        "got": "expenses#meals-while-traveling",
+        "right": true,
+        "answer": "The company reimburses meals up to $60 per day; since the dinner cost $70, you will not get all of it back.",
+        "seconds": 7.91
+      },
+      {
+        "question": "My room in Madrid costs $230, is that allowed?",
+        "expected": "expenses#hotels",
+        "got": "expenses#hotels",
+        "right": true,
+        "answer": "The limit is $250 per night in capital cities, so a cost of $230 is allowed.",
+        "seconds": 6.44
+      },
+      {
+        "question": "I have an eight-hour flight, does it have to be economy?",
+        "expected": "expenses#flights-and-trains",
+        "got": "expenses#flights-and-trains",
+        "right": true,
+        "answer": "Yes, you must fly economy on trips under 6 hours.",
+        "seconds": 6.89
+      },
+      {
+        "question": "I drove 100 km to a client, how much will I get?",
+        "expected": "expenses#using-your-own-car",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 4.93
+      },
+      {
+        "question": "Which app do I use to claim what I spent?",
+        "expected": "expenses#submitting-receipts",
+        "got": "expenses#submitting-receipts",
+        "right": true,
+        "answer": "You must submit receipts in the expense app within 30 days.",
+        "seconds": 6.51
+      },
+      {
+        "question": "I got married last week, how long do I have to include my spouse?",
+        "expected": "benefits#health-insurance",
+        "got": "benefits#health-insurance",
+        "right": true,
+        "answer": "You must add your dependent within 30 days of your marriage.",
+        "seconds": 7.22
+      },
+      {
+        "question": "Can I raise my pension payments in March?",
+        "expected": "benefits#retirement-plan",
+        "got": "benefits#retirement-plan",
+        "right": true,
+        "answer": "You can change your retirement contributions every January and July.",
+        "seconds": 6.7
+      },
+      {
+        "question": "I found a course for $900, who has to say yes?",
+        "expected": "benefits#learning-budget",
+        "got": "benefits#learning-budget",
+        "right": true,
+        "answer": "Your manager must approve the spending in advance.",
+        "seconds": 5.5
+      },
+      {
+        "question": "Is yoga covered?",
+        "expected": "benefits#wellness-allowance",
+        "got": "benefits#wellness-allowance",
+        "right": true,
+        "answer": "Yes, you can claim $40 a month for therapy sessions.",
+        "seconds": 5.9
+      },
+      {
+        "question": "Who will I talk to in my mid-year evaluation?",
+        "expected": "performance#performance-reviews",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.11
+      },
+      {
+        "question": "If I do well this year, when will I see more money?",
+        "expected": "performance#salary-reviews",
+        "got": "performance#salary-reviews",
+        "right": true,
+        "answer": "Salaries are reviewed once a year after the December performance review, and raises take effect in February.",
+        "seconds": 7.56
+      },
+      {
+        "question": "The 25th is a Sunday this month, when is the money in my account?",
+        "expected": "performance#payday",
+        "got": "performance#payday",
+        "right": true,
+        "answer": "If the 25th falls on a weekend, payment is made on the Friday before.",
+        "seconds": 7.47
+      },
+      {
+        "question": "I started two weeks ago and I want to leave, how much notice do I owe?",
+        "expected": "performance#probation-period",
+        "got": "joining_and_leaving#notice-period",
+        "right": false,
+        "answer": "You must tell your manager in writing that you are resigning. The notice period is 30 days after probation.",
+        "seconds": 7.64
+      },
+      {
+        "question": "Can I just stay late and claim the hours afterwards?",
+        "expected": "performance#overtime",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.48
+      },
+      {
+        "question": "I saw someone falsify a report and I'm scared to say it, what are my options?",
+        "expected": "conduct#reporting-a-concern",
+        "got": "conduct#reporting-a-concern",
+        "right": true,
+        "answer": "You can report misconduct to HR, any manager, or through the anonymous ethics line. Retaliation against anyone who reports in good faith is forbidden.",
+        "seconds": 7.66
+      },
+      {
+        "question": "Can I accept a $30 box of chocolates from a vendor?",
+        "expected": "conduct#gifts-from-suppliers",
+        "got": "conduct#gifts-from-suppliers",
+        "right": true,
+        "answer": "Yes, you can accept gifts worth up to $50.",
+        "seconds": 6.98
+      },
+      {
+        "question": "I'd like to teach evening classes, should I tell anyone?",
+        "expected": "conduct#outside-work",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.75
+      },
+      {
+        "question": "Can I mention a client project on Instagram?",
+        "expected": "conduct#social-media",
+        "got": "conduct#social-media",
+        "right": true,
+        "answer": "You must make it clear that any opinion shared on social media is your own.",
+        "seconds": 6.03
+      },
+      {
+        "question": "My cousin got the job I sent her, when do I receive the money?",
+        "expected": "joining_and_leaving#referral-bonus",
+        "got": "joining_and_leaving#referral-bonus",
+        "right": true,
+        "answer": "You receive $1,000 when your cousin is hired and completes the probation period.",
+        "seconds": 7.64
+      },
+      {
+        "question": "I've been here three years, how long must I stay after resigning?",
+        "expected": "joining_and_leaving#notice-period",
+        "got": "joining_and_leaving#notice-period",
+        "right": true,
+        "answer": "You must give a 30-day written notice to your manager.",
+        "seconds": 6.84
+      },
+      {
+        "question": "I work from home and I'm leaving, how do I send back the monitor?",
+        "expected": "joining_and_leaving#returning-equipment",
+        "got": "remote_work#home-office-equipment",
+        "right": false,
+        "answer": "The company provides a monitor as part of your home office equipment.",
+        "seconds": 7.06
+      },
+      {
+        "question": "I quit on Friday, when is everything settled?",
+        "expected": "joining_and_leaving#final-payment",
+        "got": "joining_and_leaving#notice-period",
+        "right": false,
+        "answer": "You must give 30 days' notice after probation to resign. Everything is settled once this period has passed.",
+        "seconds": 7.0
+      },
+      {
+        "question": "Does the company pay for my commute?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.26
+      },
+      {
+        "question": "How many vacation days do interns get?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.65
+      },
+      {
+        "question": "Can I take a six-month sabbatical?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.48
+      },
+      {
+        "question": "Is there a company car for managers?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.43
+      },
+      {
+        "question": "How much is the annual bonus?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.02
+      },
+      {
+        "question": "Can I buy extra vacation days?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.63
+      },
+      {
+        "question": "Does the health plan cover dental treatment?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.24
+      },
+      {
+        "question": "Do I get a day off for moving house?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.67
+      },
+      {
+        "question": "How many days do I get when a relative dies?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.41
+      },
+      {
+        "question": "Can I get an advance on my salary?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.43
+      },
+      {
+        "question": "Is there a daycare at the office?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 4.87
+      },
+      {
+        "question": "Will the company pay for my visa?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.38
+      },
+      {
+        "question": "How do I change my bank account for payroll?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.42
+      },
+      {
+        "question": "Can I work four longer days instead of five?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.79
+      },
+      {
+        "question": "Do you reimburse my home internet?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.64
+      },
+      {
+        "question": "What is the policy for studying for a master's degree abroad?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.01
+      },
+      {
+        "question": "Can I expense a taxi to the airport?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.36
+      },
+      {
+        "question": "Is there a discount on company products?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How do I get promoted to senior?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I bring my child to work?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.5
+      },
+      {
+        "question": "What are the visiting hours of the museum?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 5.67
+      },
+      {
+        "question": "Which laptop brand is the best?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 4.9
+      }
+    ]
+  },
+  "set": "fresh",
+  "search": {
+    "summary": {
+      "accuracy": "25/60",
+      "right_answer": "12/38",
+      "right_unknown": "13/22",
+      "answered_without_policy": 9,
+      "wrong_section": 3,
+      "median_seconds": 0.0
+    },
+    "answers": [
+      {
+        "question": "Is 25 days the full holiday entitlement, or does it grow with seniority?",
+        "expected": "vacation#annual-allowance",
+        "got": "vacation#annual-allowance",
+        "right": true,
+        "answer": "Full-time employees get 25 working days of paid vacation per calendar year. In your first year, the allowance is proportional to the months you work.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I want next Friday off, what's the process?",
+        "expected": "vacation#requesting-time-off",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "It's November and I still have eight days, what happens to them?",
+        "expected": "vacation#carryover",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "If a national holiday falls in the middle of my trip, does it cost me a day?",
+        "expected": "vacation#public-holidays",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Is it fine if I'm never in on Tuesdays?",
+        "expected": "remote_work#hybrid-schedule",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How early must I ask before working from abroad?",
+        "expected": "remote_work#working-from-another-country",
+        "got": "remote_work#working-from-another-country",
+        "right": true,
+        "answer": "You can work from another country for up to 20 working days a year. Ask HR for approval at least 30 days before you travel, because tax and visa rules may apply.",
+        "seconds": 0.0
+      },
+      {
+        "question": "My chair at home is terrible, is there a budget for a new one?",
+        "expected": "remote_work#home-office-equipment",
+        "got": "remote_work#home-office-equipment",
+        "right": true,
+        "answer": "The company provides a laptop, a monitor and a headset. You also get a one-time allowance of $300 for a desk or chair.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I finish at 2 pm every day?",
+        "expected": "remote_work#core-hours",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What time should I call in if I can't make it because of a cold?",
+        "expected": "sick_leave#reporting-an-absence",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I was out for four days, where do I send the paper from my doctor?",
+        "expected": "sick_leave#medical-certificate",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What happens to my pay after 15 days of illness?",
+        "expected": "sick_leave#sick-pay",
+        "got": "sick_leave#sick-pay",
+        "right": true,
+        "answer": "You receive full pay for up to 15 sick days per calendar year. After that, HR explains the next steps for your country.",
+        "seconds": 0.0
+      },
+      {
+        "question": "My husband is having surgery, can I be home with him?",
+        "expected": "sick_leave#caring-for-a-sick-relative",
+        "got": "sick_leave#caring-for-a-sick-relative",
+        "right": true,
+        "answer": "You can take up to 5 paid days a year to care for a sick child, partner or parent.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Is maternity leave fully paid?",
+        "expected": "parental_leave#leave-for-the-birthing-parent",
+        "got": "parental_leave#leave-for-the-birthing-parent",
+        "right": true,
+        "answer": "The birthing parent gets 20 weeks of fully paid leave. It can start up to 4 weeks before the due date.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I split my paternity weeks over the year?",
+        "expected": "parental_leave#leave-for-the-other-parent",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "My partner and I are adopting, does each of us get time?",
+        "expected": "parental_leave#adoption",
+        "got": "vacation#annual-allowance",
+        "right": false,
+        "answer": "Full-time employees get 25 working days of paid vacation per calendar year. In your first year, the allowance is proportional to the months you work.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Will my pay drop if I do fewer hours in the first month after the baby?",
+        "expected": "parental_leave#notice-and-gradual-return",
+        "got": "parental_leave#notice-and-gradual-return",
+        "right": true,
+        "answer": "Tell HR at least 60 days before your parental leave starts. When you come back, you can work 80% of your hours at full pay for the first 4 weeks.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Dinner in Berlin was 70 dollars, will I get all of it back?",
+        "expected": "expenses#meals-while-traveling",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "My room in Madrid costs $230, is that allowed?",
+        "expected": "expenses#hotels",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I have an eight-hour flight, does it have to be economy?",
+        "expected": "expenses#flights-and-trains",
+        "got": "expenses#flights-and-trains",
+        "right": true,
+        "answer": "Fly economy on trips under 6 hours. Take the train when the journey is shorter than 4 hours.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I drove 100 km to a client, how much will I get?",
+        "expected": "expenses#using-your-own-car",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Which app do I use to claim what I spent?",
+        "expected": "expenses#submitting-receipts",
+        "got": "expenses#submitting-receipts",
+        "right": true,
+        "answer": "Submit receipts in the expense app within 30 days. Approved claims are paid with the next payroll.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I got married last week, how long do I have to include my spouse?",
+        "expected": "benefits#health-insurance",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I raise my pension payments in March?",
+        "expected": "benefits#retirement-plan",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I found a course for $900, who has to say yes?",
+        "expected": "benefits#learning-budget",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Is yoga covered?",
+        "expected": "benefits#wellness-allowance",
+        "got": "benefits#health-insurance",
+        "right": false,
+        "answer": "Health insurance starts on your first day. You can add dependents within 30 days of joining, or within 30 days of a marriage or birth.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Who will I talk to in my mid-year evaluation?",
+        "expected": "performance#performance-reviews",
+        "got": "vacation#annual-allowance",
+        "right": false,
+        "answer": "Full-time employees get 25 working days of paid vacation per calendar year. In your first year, the allowance is proportional to the months you work.",
+        "seconds": 0.0
+      },
+      {
+        "question": "If I do well this year, when will I see more money?",
+        "expected": "performance#salary-reviews",
+        "got": "performance#salary-reviews",
+        "right": true,
+        "answer": "Salaries are reviewed once a year after the December performance review. Raises take effect in February.",
+        "seconds": 0.0
+      },
+      {
+        "question": "The 25th is a Sunday this month, when is the money in my account?",
+        "expected": "performance#payday",
+        "got": "performance#payday",
+        "right": true,
+        "answer": "Salaries are paid on the 25th of each month. If the 25th falls on a weekend, payment is made on the Friday before.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I started two weeks ago and I want to leave, how much notice do I owe?",
+        "expected": "performance#probation-period",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I just stay late and claim the hours afterwards?",
+        "expected": "performance#overtime",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I saw someone falsify a report and I'm scared to say it, what are my options?",
+        "expected": "conduct#reporting-a-concern",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I accept a $30 box of chocolates from a vendor?",
+        "expected": "conduct#gifts-from-suppliers",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I'd like to teach evening classes, should I tell anyone?",
+        "expected": "conduct#outside-work",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I mention a client project on Instagram?",
+        "expected": "conduct#social-media",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "My cousin got the job I sent her, when do I receive the money?",
+        "expected": "joining_and_leaving#referral-bonus",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I've been here three years, how long must I stay after resigning?",
+        "expected": "joining_and_leaving#notice-period",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I work from home and I'm leaving, how do I send back the monitor?",
+        "expected": "joining_and_leaving#returning-equipment",
+        "got": "joining_and_leaving#returning-equipment",
+        "right": true,
+        "answer": "Return your laptop, badge and other equipment on your last working day. If you work remotely, HR sends a prepaid box.",
+        "seconds": 0.0
+      },
+      {
+        "question": "I quit on Friday, when is everything settled?",
+        "expected": "joining_and_leaving#final-payment",
+        "got": "unknown",
+        "right": false,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Does the company pay for my commute?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How many vacation days do interns get?",
+        "expected": "unknown",
+        "got": "joining_and_leaving#final-payment",
+        "right": false,
+        "answer": "Your final payment includes unused vacation days and approved expenses. It is made within 10 days of your last working day.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I take a six-month sabbatical?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Is there a company car for managers?",
+        "expected": "unknown",
+        "got": "expenses#using-your-own-car",
+        "right": false,
+        "answer": "Mileage in your own car is reimbursed at $0.45 per kilometer. Tolls and parking are paid separately.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How much is the annual bonus?",
+        "expected": "unknown",
+        "got": "joining_and_leaving#referral-bonus",
+        "right": false,
+        "answer": "You receive $1,000 when someone you referred is hired and completes the probation period.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I buy extra vacation days?",
+        "expected": "unknown",
+        "got": "vacation#public-holidays",
+        "right": false,
+        "answer": "Public holidays do not count against your vacation allowance. If you have to work on a public holiday, you get one extra day off in return.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Does the health plan cover dental treatment?",
+        "expected": "unknown",
+        "got": "benefits#health-insurance",
+        "right": false,
+        "answer": "Health insurance starts on your first day. You can add dependents within 30 days of joining, or within 30 days of a marriage or birth.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Do I get a day off for moving house?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How many days do I get when a relative dies?",
+        "expected": "unknown",
+        "got": "sick_leave#caring-for-a-sick-relative",
+        "right": false,
+        "answer": "You can take up to 5 paid days a year to care for a sick child, partner or parent.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I get an advance on my salary?",
+        "expected": "unknown",
+        "got": "benefits#learning-budget",
+        "right": false,
+        "answer": "Each employee has $1,200 a year for courses, books and conferences. Your manager approves the spending in advance.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Is there a daycare at the office?",
+        "expected": "unknown",
+        "got": "remote_work#hybrid-schedule",
+        "right": false,
+        "answer": "Office staff can work from home up to 3 days a week. Tuesday is the shared office day for every team. Agree your schedule with your manager.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Will the company pay for my visa?",
+        "expected": "unknown",
+        "got": "remote_work#working-from-another-country",
+        "right": false,
+        "answer": "You can work from another country for up to 20 working days a year. Ask HR for approval at least 30 days before you travel, because tax and visa rules may apply.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How do I change my bank account for payroll?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I work four longer days instead of five?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Do you reimburse my home internet?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What is the policy for studying for a master's degree abroad?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I expense a taxi to the airport?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Is there a discount on company products?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "How do I get promoted to senior?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Can I bring my child to work?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "What are the visiting hours of the museum?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      },
+      {
+        "question": "Which laptop brand is the best?",
+        "expected": "unknown",
+        "got": "unknown",
+        "right": true,
+        "answer": "I couldn't find this in the company policies. Please ask hr@solmar.example.",
+        "seconds": 0.0
+      }
+    ]
+  },
+  "replaced_by_the_check": 1
+}

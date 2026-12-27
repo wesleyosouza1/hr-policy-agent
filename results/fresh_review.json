@@ -1,0 +1,126 @@
+{
+  "Is 25 days the full holiday entitlement, or does it grow with seniority?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "If a national holiday falls in the middle of my trip, does it cost me a day?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "Is it fine if I'm never in on Tuesdays?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "How early must I ask before working from abroad?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "My chair at home is terrible, is there a budget for a new one?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "Can I finish at 2 pm every day?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "What time should I call in if I can't make it because of a cold?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "I was out for four days, where do I send the paper from my doctor?": {
+    "verdict": "incomplete",
+    "note": "It leaves out the HR portal and the 5-day deadline."
+  },
+  "What happens to my pay after 15 days of illness?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "Is maternity leave fully paid?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "Can I split my paternity weeks over the year?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "My partner and I are adopting, does each of us get time?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "Will my pay drop if I do fewer hours in the first month after the baby?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "Dinner in Berlin was 70 dollars, will I get all of it back?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "My room in Madrid costs $230, is that allowed?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "I have an eight-hour flight, does it have to be economy?": {
+    "verdict": "wrong",
+    "note": "The rule is for trips under 6 hours, so it does not say economy is required here."
+  },
+  "Which app do I use to claim what I spent?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "I got married last week, how long do I have to include my spouse?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "Can I raise my pension payments in March?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "I found a course for $900, who has to say yes?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "Is yoga covered?": {
+    "verdict": "incomplete",
+    "note": "It names therapy instead of sports classes."
+  },
+  "If I do well this year, when will I see more money?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "The 25th is a Sunday this month, when is the money in my account?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "I started two weeks ago and I want to leave, how much notice do I owe?": {
+    "verdict": "wrong",
+    "note": "During probation the notice is 7 days, not 30."
+  },
+  "I saw someone falsify a report and I'm scared to say it, what are my options?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "Can I accept a $30 box of chocolates from a vendor?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "Can I mention a client project on Instagram?": {
+    "verdict": "incomplete",
+    "note": "It leaves out the rule about confidential information."
+  },
+  "My cousin got the job I sent her, when do I receive the money?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "I've been here three years, how long must I stay after resigning?": {
+    "verdict": "correct",
+    "note": ""
+  },
+  "I work from home and I'm leaving, how do I send back the monitor?": {
+    "verdict": "wrong",
+    "note": "It does not say how to return it. HR sends a prepaid box."
+  },
+  "I quit on Friday, when is everything settled?": {
+    "verdict": "wrong",
+    "note": "The final payment is made within 10 days of the last working day. The second sentence is invented."
+  }
+}
