@@ -1,5 +1,7 @@
 # HR policy agent
 
+[![Tests](https://github.com/wesleyosouza1/hr-policy-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/wesleyosouza1/hr-policy-agent/actions/workflows/tests.yml)
+
 An assistant that answers HR questions from employees, former employees and candidates, using only the documents written for each of them.
 
 > **Fictional data.** This repository is a small version, built from scratch, of a real project. The company, documents and people are invented, and the results below are **not** the company's.
